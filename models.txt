@@ -1,0 +1,25 @@
+
+User => username, fullName, role(admin, admin, user), departmentId, groupId , jobType("teacher","student"), jobName("Plan ylymlaryn kandidaty)
+
+
+Faculty => name, description 
+Department => name, facultyId, description
+Jobs => name, facultyId, description
+Groups => name, facultyId
+
+FacultyToLead => facultyId, userId, jobName
+DepartmentToLead => departmentId, userId, jobName
+
+
+Category => name, parentId, ?
+
+
+Media => name, categoryId, description, fileId, userId(goshmaly)
+Files => path,mimetype,originalName,mimetype,size
+
+MediaToViews => mediaId, userId
+
+Comments => content, userId, mediaId
+
+
+
